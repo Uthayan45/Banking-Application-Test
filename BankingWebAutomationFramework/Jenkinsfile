@@ -10,7 +10,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main', 
-                    url: 'https://github.com/your-repo/BankingWebAutomationFramework.git'
+                    url: 'https://github.com/Uthayan45/Banking-Application-Test.git'
             }
         }
         
