@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+    <configuration>
+        <reportType>html</reportType>
+        <theme>dark</theme>
+        <documentTitle>Banking Automation Report</documentTitle>
+        <encoding>UTF-8</encoding>
+        <protocol>https</protocol>
+        <timelineEnabled>true</timelineEnabled>
+        <testViewChart>true</testViewChart>
+    </configuration>
+</extentreports>

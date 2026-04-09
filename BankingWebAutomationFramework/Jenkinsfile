@@ -1,0 +1,45 @@
+pipeline {
+    agent any
+    
+    tools {
+        maven 'Maven-3.8'
+        jdk 'JDK-11'
+    }
+    
+    stages {
+        stage('Checkout') {
+            steps {
+                git branch: 'main', 
+                    url: 'https://github.com/your-repo/BankingWebAutomationFramework.git'
+            }
+        }
+        
+        stage('Clean & Install') {
+            steps {
+                sh 'mvn clean install'
+            }
+        }
+        
+        stage('Test Execution') {
+            steps {
+                sh 'mvn test'
+            }
+            post {
+                always {
+                    publishHTML([
+                        reportDir: 'test-output/reports',
+                        reportFiles: 'ExtentReport.html',
+                        reportName: 'Test Execution Report'
+                    ])
+                    archiveArtifacts artifacts: 'test-output/reports/*.html', allowEmptyArchive: true
+                }
+            }
+        }
+    }
+    
+    post {
+        always {
+            cleanWs()
+        }
+    }
+}

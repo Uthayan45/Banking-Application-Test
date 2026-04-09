@@ -1,0 +1,596 @@
+2026-04-09 15:24:47 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 15:24:56 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver
+2026-04-09 15:25:00 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 15:25:05 [main] INFO  com.banking.utils.LoggerUtils - Setting up AccountSummaryTest
+2026-04-09 15:25:05 [main] INFO  com.banking.utils.LoggerUtils - Setting up AccountSummaryTest
+2026-04-09 15:25:05 [main] INFO  com.banking.utils.LoggerUtils - Setting up AccountSummaryTest
+2026-04-09 15:25:06 [main] INFO  com.banking.utils.LoggerUtils - Setting up AccountSummaryTest
+2026-04-09 15:25:06 [main] INFO  com.banking.utils.LoggerUtils - Setting up AccountSummaryTest
+2026-04-09 15:25:06 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver
+2026-04-09 15:25:09 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 15:25:12 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 15:25:12 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 15:25:12 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 15:25:12 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 15:25:12 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 15:25:12 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 15:25:12 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver
+2026-04-09 15:25:15 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 15:25:18 [main] INFO  com.banking.utils.LoggerUtils - Setting up BeneficiaryManagementTest
+2026-04-09 15:25:18 [main] INFO  com.banking.utils.LoggerUtils - Setting up BeneficiaryManagementTest
+2026-04-09 15:25:18 [main] INFO  com.banking.utils.LoggerUtils - Setting up BeneficiaryManagementTest
+2026-04-09 15:25:18 [main] INFO  com.banking.utils.LoggerUtils - Setting up BeneficiaryManagementTest
+2026-04-09 15:25:18 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver
+2026-04-09 15:25:21 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 15:25:24 [main] INFO  com.banking.utils.LoggerUtils - Setting up TransactionHistoryTest
+2026-04-09 15:25:24 [main] INFO  com.banking.utils.LoggerUtils - Setting up TransactionHistoryTest
+2026-04-09 15:25:24 [main] INFO  com.banking.utils.LoggerUtils - Setting up TransactionHistoryTest
+2026-04-09 15:25:24 [main] INFO  com.banking.utils.LoggerUtils - Setting up TransactionHistoryTest
+2026-04-09 15:25:24 [main] INFO  com.banking.utils.LoggerUtils - Setting up TransactionHistoryTest
+2026-04-09 15:25:24 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver
+2026-04-09 15:25:26 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 15:25:30 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver
+2026-04-09 15:30:29 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 15:30:40 [main] INFO  com.banking.utils.LoggerUtils - Application launched: https://parabank.parasoft.com/parabank/index.htm
+2026-04-09 15:30:40 [main] INFO  com.banking.utils.LoggerUtils - Starting testInvalidLogin
+2026-04-09 15:30:40 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: wronguser
+2026-04-09 15:30:42 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: wronguser
+2026-04-09 15:30:42 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: wrongpass
+2026-04-09 15:30:44 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 15:31:04 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 15:31:35 [main] INFO  com.banking.utils.LoggerUtils - Starting testEmptyUsername
+2026-04-09 15:31:35 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: 
+2026-04-09 15:32:07 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:32:38 [main] INFO  com.banking.utils.LoggerUtils - Starting testEmptyPassword
+2026-04-09 15:32:38 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:33:09 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:33:40 [main] INFO  com.banking.utils.LoggerUtils - Starting testBothFieldsEmpty
+2026-04-09 15:33:40 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: 
+2026-04-09 15:34:12 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:34:43 [main] INFO  com.banking.utils.LoggerUtils - Starting testErrorMessageForInvalidLogin
+2026-04-09 15:34:43 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: wronguser
+2026-04-09 15:35:14 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:35:35 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver
+2026-04-09 15:35:36 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 15:35:44 [main] INFO  com.banking.utils.LoggerUtils - Application launched: https://parabank.parasoft.com/parabank/index.htm
+2026-04-09 15:35:44 [main] INFO  com.banking.utils.LoggerUtils - Setting up AccountSummaryTest
+2026-04-09 15:35:45 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:35:48 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 15:35:49 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 15:35:49 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 15:36:10 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 15:36:10 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 15:36:10 [main] INFO  com.banking.utils.LoggerUtils - Testing account balance display
+2026-04-09 15:36:19 [main] INFO  com.banking.utils.LoggerUtils - Account balance: -$2850.00
+2026-04-09 15:36:19 [main] INFO  com.banking.utils.LoggerUtils - Setting up AccountSummaryTest
+2026-04-09 15:36:22 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:36:54 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:36:54 [main] INFO  com.banking.utils.LoggerUtils - Setting up AccountSummaryTest
+2026-04-09 15:36:55 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:37:26 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:37:26 [main] INFO  com.banking.utils.LoggerUtils - Setting up AccountSummaryTest
+2026-04-09 15:37:27 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:37:58 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:37:58 [main] INFO  com.banking.utils.LoggerUtils - Setting up AccountSummaryTest
+2026-04-09 15:37:59 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:38:30 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:38:30 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver
+2026-04-09 15:38:31 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 15:39:04 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 15:39:34 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 15:40:05 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 15:40:25 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:40:27 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 15:40:28 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 15:40:29 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 15:40:50 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 15:40:50 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 15:40:51 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Fund Transfer Link
+2026-04-09 15:40:51 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 15:40:52 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:41:23 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:41:23 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 15:41:24 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:41:55 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:41:55 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 15:41:56 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:42:27 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:42:27 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver
+2026-04-09 15:42:28 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 15:42:35 [main] INFO  com.banking.utils.LoggerUtils - Application launched: https://parabank.parasoft.com/parabank/index.htm
+2026-04-09 15:42:35 [main] INFO  com.banking.utils.LoggerUtils - Setting up BeneficiaryManagementTest
+2026-04-09 15:42:35 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:42:37 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 15:42:37 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 15:42:39 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 15:43:00 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 15:43:00 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 15:43:01 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Bill Pay Link
+2026-04-09 15:43:01 [main] INFO  com.banking.utils.LoggerUtils - Testing add new beneficiary
+2026-04-09 15:43:02 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Payee Name: Test User 283
+2026-04-09 15:43:02 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Address: 123 Test Street
+2026-04-09 15:43:03 [main] INFO  com.banking.utils.LoggerUtils - Entered text in City: Test City
+2026-04-09 15:43:03 [main] INFO  com.banking.utils.LoggerUtils - Entered text in State: TS
+2026-04-09 15:43:04 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Zip Code: 12345
+2026-04-09 15:43:04 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Phone: 1234567890
+2026-04-09 15:43:04 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Account Number: 9239834781
+2026-04-09 15:43:05 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Verify Account: 9239834781
+2026-04-09 15:43:05 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Amount: 10
+2026-04-09 15:43:06 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Send Payment Button
+2026-04-09 15:43:06 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Bill Payment Service
+2026-04-09 15:43:27 [main] INFO  com.banking.utils.LoggerUtils - Setting up BeneficiaryManagementTest
+2026-04-09 15:43:27 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:43:58 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:43:58 [main] INFO  com.banking.utils.LoggerUtils - Setting up BeneficiaryManagementTest
+2026-04-09 15:43:59 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:44:30 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:44:30 [main] INFO  com.banking.utils.LoggerUtils - Setting up BeneficiaryManagementTest
+2026-04-09 15:44:32 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:45:04 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:45:04 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver
+2026-04-09 15:45:07 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 15:45:13 [main] INFO  com.banking.utils.LoggerUtils - Application launched: https://parabank.parasoft.com/parabank/index.htm
+2026-04-09 15:45:13 [main] INFO  com.banking.utils.LoggerUtils - Setting up TransactionHistoryTest
+2026-04-09 15:45:14 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:45:16 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 15:45:16 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 15:45:18 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 15:45:38 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 15:45:38 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 15:45:40 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: First Account Number Link
+2026-04-09 15:45:41 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Find Transactions Link
+2026-04-09 15:45:41 [main] INFO  com.banking.utils.LoggerUtils - Testing transaction history display
+2026-04-09 15:45:51 [main] INFO  com.banking.utils.LoggerUtils - Total transactions found: 0
+2026-04-09 15:45:51 [main] INFO  com.banking.utils.LoggerUtils - Setting up TransactionHistoryTest
+2026-04-09 15:45:51 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:46:22 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:46:23 [main] INFO  com.banking.utils.LoggerUtils - Setting up TransactionHistoryTest
+2026-04-09 15:46:24 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:46:55 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:46:55 [main] INFO  com.banking.utils.LoggerUtils - Setting up TransactionHistoryTest
+2026-04-09 15:46:56 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:47:27 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:47:27 [main] INFO  com.banking.utils.LoggerUtils - Setting up TransactionHistoryTest
+2026-04-09 15:47:28 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:48:00 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:48:00 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver
+2026-04-09 15:48:03 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 15:48:09 [main] INFO  com.banking.utils.LoggerUtils - Application launched: https://parabank.parasoft.com/parabank/index.htm
+2026-04-09 15:48:10 [main] INFO  com.banking.utils.LoggerUtils - Testing SQL Injection prevention
+2026-04-09 15:48:10 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: ' OR '1'='1
+2026-04-09 15:48:11 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: ' OR '1'='1
+2026-04-09 15:48:12 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: anything
+2026-04-09 15:48:15 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 15:49:47 [main] ERROR com.banking.utils.LoggerUtils - Login failed - no success indicator
+2026-04-09 15:50:19 [main] INFO  com.banking.utils.LoggerUtils - Testing XSS prevention
+2026-04-09 15:50:19 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:50:20 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 15:50:20 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 15:50:22 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 15:50:43 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 15:50:43 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 15:50:45 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Fund Transfer Link
+2026-04-09 15:50:46 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Amount: <script>alert('XSS')</script>
+2026-04-09 15:50:46 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Transfer Button
+2026-04-09 15:51:08 [main] INFO  com.banking.utils.LoggerUtils - Testing amount field validation
+2026-04-09 15:51:08 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:51:39 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:51:40 [main] INFO  com.banking.utils.LoggerUtils - Testing error message display
+2026-04-09 15:51:40 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: 
+2026-04-09 15:52:11 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:52:42 [main] INFO  com.banking.utils.LoggerUtils - Testing no sensitive data in URL
+2026-04-09 15:52:42 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 15:53:13 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:53:13 [main] INFO  com.banking.utils.LoggerUtils - Sensitive data not exposed in URL
+2026-04-09 15:53:14 [main] INFO  com.banking.utils.LoggerUtils - Testing multiple invalid login attempts
+2026-04-09 15:53:14 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: wrong0
+2026-04-09 15:53:46 [main] ERROR com.banking.utils.LoggerUtils - Exception during login: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.name: username' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 15:54:17 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver
+2026-04-09 17:41:21 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 17:41:31 [main] INFO  com.banking.utils.LoggerUtils - Application launched: https://parabank.parasoft.com/parabank/index.htm
+2026-04-09 17:41:32 [main] INFO  com.banking.utils.LoggerUtils - Starting testInvalidLogin
+2026-04-09 17:41:32 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: wronguser
+2026-04-09 17:41:35 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: wronguser
+2026-04-09 17:41:36 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: wrongpass
+2026-04-09 17:41:37 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:41:59 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:42:00 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:42:01 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Logout Link
+2026-04-09 17:42:04 [main] INFO  com.banking.utils.LoggerUtils - Starting testEmptyUsername
+2026-04-09 17:42:04 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: 
+2026-04-09 17:42:07 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: 
+2026-04-09 17:42:07 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:42:08 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:42:10 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Error Message: Please enter a username and password.
+2026-04-09 17:42:10 [main] ERROR com.banking.utils.LoggerUtils - Login failed: Please enter a username and password.
+2026-04-09 17:42:10 [main] INFO  com.banking.utils.LoggerUtils - testEmptyUsername completed
+2026-04-09 17:42:11 [main] INFO  com.banking.utils.LoggerUtils - Starting testEmptyPassword
+2026-04-09 17:42:11 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:42:13 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:42:14 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: 
+2026-04-09 17:42:14 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:42:16 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Error Message: Please enter a username and password.
+2026-04-09 17:42:16 [main] ERROR com.banking.utils.LoggerUtils - Login failed: Please enter a username and password.
+2026-04-09 17:42:16 [main] INFO  com.banking.utils.LoggerUtils - testEmptyPassword completed
+2026-04-09 17:42:17 [main] INFO  com.banking.utils.LoggerUtils - Starting testBothFieldsEmpty
+2026-04-09 17:42:17 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: 
+2026-04-09 17:42:19 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: 
+2026-04-09 17:42:19 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: 
+2026-04-09 17:42:19 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:42:22 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Error Message: Please enter a username and password.
+2026-04-09 17:42:22 [main] ERROR com.banking.utils.LoggerUtils - Login failed: Please enter a username and password.
+2026-04-09 17:42:23 [main] INFO  com.banking.utils.LoggerUtils - testBothFieldsEmpty completed
+2026-04-09 17:42:23 [main] INFO  com.banking.utils.LoggerUtils - Starting testErrorMessageForInvalidLogin
+2026-04-09 17:42:23 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: wronguser
+2026-04-09 17:42:28 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: wronguser
+2026-04-09 17:42:29 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: wrongpass
+2026-04-09 17:42:30 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:42:53 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:42:53 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:42:54 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Logout Link
+2026-04-09 17:42:56 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver
+2026-04-09 17:42:58 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 17:43:04 [main] INFO  com.banking.utils.LoggerUtils - Application launched: https://parabank.parasoft.com/parabank/index.htm
+2026-04-09 17:43:04 [main] INFO  com.banking.utils.LoggerUtils - Setting up AccountSummaryTest
+2026-04-09 17:43:05 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:43:12 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:43:15 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:43:17 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:43:40 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:43:40 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:43:40 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:43:40 [main] INFO  com.banking.utils.LoggerUtils - Testing account balance display
+2026-04-09 17:43:41 [main] INFO  com.banking.utils.LoggerUtils - Account balance: -$95737.06
+2026-04-09 17:43:41 [main] INFO  com.banking.utils.LoggerUtils - Setting up AccountSummaryTest
+2026-04-09 17:43:41 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:43:44 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:43:45 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:43:46 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:44:09 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:44:09 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:44:09 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:44:09 [main] INFO  com.banking.utils.LoggerUtils - Testing account number visibility
+2026-04-09 17:44:09 [main] INFO  com.banking.utils.LoggerUtils - Account number: 13344
+2026-04-09 17:44:09 [main] INFO  com.banking.utils.LoggerUtils - Setting up AccountSummaryTest
+2026-04-09 17:44:10 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:44:13 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:44:13 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:44:15 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:44:37 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:44:38 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:44:38 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:44:38 [main] INFO  com.banking.utils.LoggerUtils - Testing dashboard load
+2026-04-09 17:44:38 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:44:38 [main] INFO  com.banking.utils.LoggerUtils - Number of accounts: 22
+2026-04-09 17:44:38 [main] INFO  com.banking.utils.LoggerUtils - Setting up AccountSummaryTest
+2026-04-09 17:44:38 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:44:41 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:44:42 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:44:42 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:45:04 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:45:04 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:45:04 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:45:04 [main] INFO  com.banking.utils.LoggerUtils - Testing navigation to Fund Transfer
+2026-04-09 17:45:05 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Fund Transfer Link
+2026-04-09 17:45:05 [main] INFO  com.banking.utils.LoggerUtils - Successfully navigated to Fund Transfer page
+2026-04-09 17:45:05 [main] INFO  com.banking.utils.LoggerUtils - Setting up AccountSummaryTest
+2026-04-09 17:45:06 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:45:09 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:45:09 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:45:09 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:45:32 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:45:32 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:45:32 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:45:32 [main] INFO  com.banking.utils.LoggerUtils - Testing navigation to Transaction History
+2026-04-09 17:45:33 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: First Account Number Link
+2026-04-09 17:45:34 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Find Transactions Link
+2026-04-09 17:45:34 [main] INFO  com.banking.utils.LoggerUtils - Successfully navigated to Transaction History page
+2026-04-09 17:45:34 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver
+2026-04-09 17:45:35 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 17:45:40 [main] INFO  com.banking.utils.LoggerUtils - Application launched: https://parabank.parasoft.com/parabank/index.htm
+2026-04-09 17:45:40 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 17:45:41 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:45:42 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:45:43 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:45:43 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:46:05 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:46:05 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:46:05 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:46:06 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Fund Transfer Link
+2026-04-09 17:46:07 [main] INFO  com.banking.utils.LoggerUtils - Testing successful fund transfer with amount: 100
+2026-04-09 17:46:07 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Amount: 100
+2026-04-09 17:46:07 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Transfer Button
+2026-04-09 17:46:08 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Success Message: Transfer Complete!
+2026-04-09 17:46:08 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Success Message: Transfer Complete!
+2026-04-09 17:46:08 [main] INFO  com.banking.utils.LoggerUtils - Fund transfer successful
+2026-04-09 17:46:08 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 17:46:09 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:46:11 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:46:11 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:46:13 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:46:35 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:46:36 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:46:36 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:46:37 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Fund Transfer Link
+2026-04-09 17:46:37 [main] INFO  com.banking.utils.LoggerUtils - Testing zero amount transfer
+2026-04-09 17:46:37 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Amount: 0
+2026-04-09 17:46:37 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Transfer Button
+2026-04-09 17:46:58 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 17:46:58 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:47:00 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:47:01 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:47:01 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:47:23 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:47:23 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:47:23 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:47:25 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Fund Transfer Link
+2026-04-09 17:47:25 [main] INFO  com.banking.utils.LoggerUtils - Testing negative amount transfer: -100
+2026-04-09 17:47:25 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Amount: -100
+2026-04-09 17:47:25 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Transfer Button
+2026-04-09 17:47:46 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 17:47:46 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:47:48 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:47:48 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:47:50 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:48:12 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:48:12 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:48:12 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:48:13 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Fund Transfer Link
+2026-04-09 17:48:13 [main] INFO  com.banking.utils.LoggerUtils - Testing invalid amount transfer: abc
+2026-04-09 17:48:13 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Amount: abc
+2026-04-09 17:48:14 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Transfer Button
+2026-04-09 17:48:34 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 17:48:35 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:48:37 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:48:37 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:48:39 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:49:02 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:49:02 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:49:02 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:49:04 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Fund Transfer Link
+2026-04-09 17:49:04 [main] INFO  com.banking.utils.LoggerUtils - Testing empty amount transfer
+2026-04-09 17:49:04 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Amount: 
+2026-04-09 17:49:04 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Transfer Button
+2026-04-09 17:49:25 [main] INFO  com.banking.utils.LoggerUtils - Setting up FundTransferTest
+2026-04-09 17:49:25 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:49:27 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:49:28 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:49:28 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:49:50 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:49:50 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:49:50 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:49:51 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Fund Transfer Link
+2026-04-09 17:49:51 [main] INFO  com.banking.utils.LoggerUtils - Testing decimal amount transfer: 100.50
+2026-04-09 17:49:52 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Amount: 100.50
+2026-04-09 17:49:52 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Transfer Button
+2026-04-09 17:49:52 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver
+2026-04-09 17:49:53 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 17:49:57 [main] INFO  com.banking.utils.LoggerUtils - Application launched: https://parabank.parasoft.com/parabank/index.htm
+2026-04-09 17:49:57 [main] INFO  com.banking.utils.LoggerUtils - Setting up BeneficiaryManagementTest
+2026-04-09 17:49:58 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:50:03 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:50:03 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:50:04 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:50:26 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:50:26 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:50:26 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:50:27 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Bill Pay Link
+2026-04-09 17:50:27 [main] INFO  com.banking.utils.LoggerUtils - Testing add new beneficiary
+2026-04-09 17:50:28 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Payee Name: Test User 396
+2026-04-09 17:50:28 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Address: 123 Test Street
+2026-04-09 17:50:29 [main] INFO  com.banking.utils.LoggerUtils - Entered text in City: Test City
+2026-04-09 17:50:29 [main] INFO  com.banking.utils.LoggerUtils - Entered text in State: TS
+2026-04-09 17:50:29 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Zip Code: 12345
+2026-04-09 17:50:30 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Phone: 1234567890
+2026-04-09 17:50:30 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Account Number: 5175151274
+2026-04-09 17:50:31 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Verify Account: 5175151274
+2026-04-09 17:50:31 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Amount: 10
+2026-04-09 17:50:31 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Send Payment Button
+2026-04-09 17:50:31 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Bill Payment Service
+2026-04-09 17:50:52 [main] INFO  com.banking.utils.LoggerUtils - Setting up BeneficiaryManagementTest
+2026-04-09 17:50:53 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:50:55 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:50:56 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:50:56 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:51:18 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:51:19 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:51:19 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:51:21 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Bill Pay Link
+2026-04-09 17:51:21 [main] INFO  com.banking.utils.LoggerUtils - Testing empty beneficiary name
+2026-04-09 17:51:21 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Payee Name: 
+2026-04-09 17:51:22 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Address: 123 Test Street
+2026-04-09 17:51:22 [main] INFO  com.banking.utils.LoggerUtils - Entered text in City: Test City
+2026-04-09 17:51:22 [main] INFO  com.banking.utils.LoggerUtils - Entered text in State: TS
+2026-04-09 17:51:23 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Zip Code: 12345
+2026-04-09 17:51:23 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Phone: 1234567890
+2026-04-09 17:51:23 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Account Number: 1234567890
+2026-04-09 17:51:23 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Verify Account: 1234567890
+2026-04-09 17:51:24 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Amount: 10
+2026-04-09 17:51:24 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Send Payment Button
+2026-04-09 17:51:24 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Error Message: Payee name is required.
+2026-04-09 17:51:24 [main] INFO  com.banking.utils.LoggerUtils - Empty name test completed
+2026-04-09 17:51:24 [main] INFO  com.banking.utils.LoggerUtils - Setting up BeneficiaryManagementTest
+2026-04-09 17:51:25 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:51:27 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:51:27 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:51:29 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:51:51 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:51:52 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:51:52 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:51:53 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Bill Pay Link
+2026-04-09 17:51:53 [main] INFO  com.banking.utils.LoggerUtils - Testing empty account number
+2026-04-09 17:51:53 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Payee Name: Test User
+2026-04-09 17:51:53 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Address: 123 Test Street
+2026-04-09 17:51:54 [main] INFO  com.banking.utils.LoggerUtils - Entered text in City: Test City
+2026-04-09 17:51:54 [main] INFO  com.banking.utils.LoggerUtils - Entered text in State: TS
+2026-04-09 17:51:54 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Zip Code: 12345
+2026-04-09 17:51:55 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Phone: 1234567890
+2026-04-09 17:51:55 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Account Number: 
+2026-04-09 17:51:55 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Verify Account: 
+2026-04-09 17:51:55 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Amount: 10
+2026-04-09 17:51:55 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Send Payment Button
+2026-04-09 17:52:16 [main] INFO  com.banking.utils.LoggerUtils - Setting up BeneficiaryManagementTest
+2026-04-09 17:52:17 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:52:19 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:52:20 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:52:20 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:52:42 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:52:43 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:52:43 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:52:43 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Bill Pay Link
+2026-04-09 17:52:44 [main] INFO  com.banking.utils.LoggerUtils - Testing special characters in name: Test@#$
+2026-04-09 17:52:44 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Payee Name: Test@#$
+2026-04-09 17:52:44 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Address: 123 Test Street
+2026-04-09 17:52:44 [main] INFO  com.banking.utils.LoggerUtils - Entered text in City: Test City
+2026-04-09 17:52:45 [main] INFO  com.banking.utils.LoggerUtils - Entered text in State: TS
+2026-04-09 17:52:45 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Zip Code: 12345
+2026-04-09 17:52:45 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Phone: 1234567890
+2026-04-09 17:52:46 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Account Number: 1234567890
+2026-04-09 17:52:46 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Verify Account: 1234567890
+2026-04-09 17:52:47 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Amount: 10
+2026-04-09 17:52:47 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Send Payment Button
+2026-04-09 17:52:47 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver
+2026-04-09 17:52:48 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 17:52:53 [main] INFO  com.banking.utils.LoggerUtils - Application launched: https://parabank.parasoft.com/parabank/index.htm
+2026-04-09 17:52:53 [main] INFO  com.banking.utils.LoggerUtils - Setting up TransactionHistoryTest
+2026-04-09 17:52:54 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:52:57 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:52:57 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:52:59 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:53:21 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:53:22 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:53:22 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:53:23 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: First Account Number Link
+2026-04-09 17:53:24 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Find Transactions Link
+2026-04-09 17:53:24 [main] INFO  com.banking.utils.LoggerUtils - Testing transaction history display
+2026-04-09 17:53:34 [main] INFO  com.banking.utils.LoggerUtils - Total transactions found: 0
+2026-04-09 17:53:34 [main] INFO  com.banking.utils.LoggerUtils - Setting up TransactionHistoryTest
+2026-04-09 17:53:34 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:53:37 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:53:37 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:53:38 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:54:00 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:54:01 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:54:01 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:54:02 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: First Account Number Link
+2026-04-09 17:54:03 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Find Transactions Link
+2026-04-09 17:54:03 [main] INFO  com.banking.utils.LoggerUtils - Testing filter by debit transactions
+2026-04-09 17:54:33 [main] ERROR com.banking.utils.LoggerUtils - Failed to select Debit from Transaction Type: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.id: transactionType' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 17:54:33 [main] WARN  com.banking.utils.LoggerUtils - Failed to filter by transaction type 'Debit': Dropdown selection failed: Transaction Type
+2026-04-09 17:54:43 [main] INFO  com.banking.utils.LoggerUtils - Debit transactions count: 0
+2026-04-09 17:54:43 [main] INFO  com.banking.utils.LoggerUtils - Setting up TransactionHistoryTest
+2026-04-09 17:54:44 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:54:46 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:54:46 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:54:47 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:55:09 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:55:09 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:55:09 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:55:10 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: First Account Number Link
+2026-04-09 17:55:11 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Find Transactions Link
+2026-04-09 17:55:11 [main] INFO  com.banking.utils.LoggerUtils - Testing filter by credit transactions
+2026-04-09 17:55:42 [main] ERROR com.banking.utils.LoggerUtils - Failed to select Credit from Transaction Type: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.id: transactionType' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 17:55:42 [main] WARN  com.banking.utils.LoggerUtils - Failed to filter by transaction type 'Credit': Dropdown selection failed: Transaction Type
+2026-04-09 17:55:52 [main] INFO  com.banking.utils.LoggerUtils - Credit transactions count: 0
+2026-04-09 17:55:52 [main] INFO  com.banking.utils.LoggerUtils - Setting up TransactionHistoryTest
+2026-04-09 17:55:52 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:55:55 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:55:55 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:55:57 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:56:20 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:56:20 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:56:20 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:56:21 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: First Account Number Link
+2026-04-09 17:56:22 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Find Transactions Link
+2026-04-09 17:56:22 [main] INFO  com.banking.utils.LoggerUtils - Testing reset filter
+2026-04-09 17:56:52 [main] ERROR com.banking.utils.LoggerUtils - Failed to select Debit from Transaction Type: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.id: transactionType' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 17:56:52 [main] WARN  com.banking.utils.LoggerUtils - Failed to filter by transaction type 'Debit': Dropdown selection failed: Transaction Type
+2026-04-09 17:57:43 [main] ERROR com.banking.utils.LoggerUtils - Failed to click on: Reset Button - no such element: Unable to locate element: {"method":"link text","selector":"Reset"}
+  (Session info: chrome=146.0.7680.178)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5b23841b609ffd00252696a8ab5fcc9e, findElement {using=link text, value=Reset}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.178, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\uthay\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55551}, goog:processID: 14888, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55551/devtoo..., se:cdpVersion: 146.0.7680.178, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5b23841b609ffd00252696a8ab5fcc9e
+2026-04-09 17:57:43 [main] WARN  com.banking.utils.LoggerUtils - Reset button not available: Element not clickable: Reset Button
+2026-04-09 17:57:53 [main] INFO  com.banking.utils.LoggerUtils - Filtered count: 0, All count: 0
+2026-04-09 17:57:53 [main] INFO  com.banking.utils.LoggerUtils - Setting up TransactionHistoryTest
+2026-04-09 17:57:54 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 17:58:03 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 17:58:03 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 17:58:03 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 17:58:26 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:58:26 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 17:58:26 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 17:58:27 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: First Account Number Link
+2026-04-09 17:58:28 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Find Transactions Link
+2026-04-09 17:58:28 [main] INFO  com.banking.utils.LoggerUtils - Testing invalid filter
+2026-04-09 17:58:59 [main] ERROR com.banking.utils.LoggerUtils - Failed to select Invalid from Transaction Type: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.id: transactionType' (tried for 20 second(s) with 500 milliseconds interval)
+2026-04-09 17:58:59 [main] WARN  com.banking.utils.LoggerUtils - Failed to filter by transaction type 'Invalid': Dropdown selection failed: Transaction Type
+2026-04-09 17:59:19 [main] INFO  com.banking.utils.LoggerUtils - Invalid filter handled. Message: 
+2026-04-09 17:59:19 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver
+2026-04-09 17:59:20 [main] INFO  com.banking.utils.LoggerUtils - Initializing WebDriver for browser: chrome
+2026-04-09 17:59:25 [main] INFO  com.banking.utils.LoggerUtils - Application launched: https://parabank.parasoft.com/parabank/index.htm
+2026-04-09 17:59:26 [main] INFO  com.banking.utils.LoggerUtils - Testing SQL Injection prevention
+2026-04-09 17:59:26 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: ' OR '1'='1
+2026-04-09 17:59:29 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: ' OR '1'='1
+2026-04-09 17:59:29 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: anything
+2026-04-09 17:59:31 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 18:00:34 [main] ERROR com.banking.utils.LoggerUtils - Login failed - dashboard not loaded
+2026-04-09 18:01:06 [main] INFO  com.banking.utils.LoggerUtils - Testing XSS prevention
+2026-04-09 18:01:06 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 18:01:08 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 18:01:08 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 18:01:10 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 18:01:32 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 18:01:32 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 18:01:32 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 18:01:33 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Fund Transfer Link
+2026-04-09 18:01:34 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Amount: <script>alert('XSS')</script>
+2026-04-09 18:01:34 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Transfer Button
+2026-04-09 18:01:55 [main] INFO  com.banking.utils.LoggerUtils - Testing amount field validation
+2026-04-09 18:01:55 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 18:01:58 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 18:01:58 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 18:01:58 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 18:02:21 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 18:02:21 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 18:02:21 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 18:02:22 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Fund Transfer Link
+2026-04-09 18:02:22 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 18:02:25 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 18:02:25 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 18:02:25 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 18:02:48 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 18:02:48 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 18:02:48 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 18:02:49 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Fund Transfer Link
+2026-04-09 18:02:49 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Amount: abc
+2026-04-09 18:02:50 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Transfer Button
+2026-04-09 18:03:11 [main] INFO  com.banking.utils.LoggerUtils - Testing error message display
+2026-04-09 18:03:11 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: 
+2026-04-09 18:03:13 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: 
+2026-04-09 18:03:13 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: 
+2026-04-09 18:03:14 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 18:03:16 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Error Message: Please enter a username and password.
+2026-04-09 18:03:16 [main] ERROR com.banking.utils.LoggerUtils - Login failed: Please enter a username and password.
+2026-04-09 18:03:16 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Error Message: Please enter a username and password.
+2026-04-09 18:03:16 [main] INFO  com.banking.utils.LoggerUtils - Error message: Please enter a username and password.
+2026-04-09 18:03:17 [main] INFO  com.banking.utils.LoggerUtils - Testing no sensitive data in URL
+2026-04-09 18:03:17 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: john
+2026-04-09 18:03:19 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: john
+2026-04-09 18:03:20 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: demo
+2026-04-09 18:03:20 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 18:03:43 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 18:03:43 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 18:03:43 [main] INFO  com.banking.utils.LoggerUtils - Sensitive data not exposed in URL
+2026-04-09 18:03:43 [main] INFO  com.banking.utils.LoggerUtils - Testing multiple invalid login attempts
+2026-04-09 18:03:44 [main] INFO  com.banking.utils.LoggerUtils - Attempting login with username: wrong0
+2026-04-09 18:03:46 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Username: wrong0
+2026-04-09 18:03:46 [main] INFO  com.banking.utils.LoggerUtils - Entered text in Password: wrongpass
+2026-04-09 18:03:48 [main] INFO  com.banking.utils.LoggerUtils - Clicked on: Login Button
+2026-04-09 18:04:10 [main] INFO  com.banking.utils.LoggerUtils - Retrieved text from Page Title: Accounts Overview
+2026-04-09 18:04:11 [main] INFO  com.banking.utils.LoggerUtils - Login successful
+2026-04-09 18:04:41 [main] INFO  com.banking.utils.LoggerUtils - Closing WebDriver

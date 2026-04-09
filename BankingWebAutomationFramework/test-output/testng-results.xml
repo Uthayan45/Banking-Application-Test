@@ -1,0 +1,857 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="31" passed="19" failed="12" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-09T17:41:19 IST" name="Banking Application Test Suite" finished-at="2026-04-09T18:04:42 IST" duration-ms="1403307">
+    <groups>
+    </groups>
+    <test started-at="2026-04-09T17:41:19 IST" name="Chrome Tests" finished-at="2026-04-09T18:04:42 IST" duration-ms="1403307">
+      <class name="com.banking.testcases.BeneficiaryManagementTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,org.testng.ITestContext)[pri:0, instance:com.banking.testcases.BeneficiaryManagementTest@6913c1fb]" started-at="2026-04-09T17:49:53 IST" name="setUp" finished-at="2026-04-09T17:49:57 IST" duration-ms="4826" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@691533f]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.BeneficiaryManagementTest@6913c1fb]" started-at="2026-04-09T17:49:57 IST" name="setup" finished-at="2026-04-09T17:50:27 IST" duration-ms="29961" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testAddNewBeneficiary()[pri:1, instance:com.banking.testcases.BeneficiaryManagementTest@6913c1fb]" started-at="2026-04-09T17:50:27 IST" name="testAddNewBeneficiary" description="Verify adding new beneficiary" finished-at="2026-04-09T17:50:52 IST" duration-ms="24507" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Payment should be processed expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Payment should be processed expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.banking.testcases.BeneficiaryManagementTest.testAddNewBeneficiary(BeneficiaryManagementTest.java:46)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAddNewBeneficiary -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.BeneficiaryManagementTest@6913c1fb]" started-at="2026-04-09T17:50:52 IST" name="setup" finished-at="2026-04-09T17:51:21 IST" duration-ms="29154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testEmptyBeneficiaryName()[pri:2, instance:com.banking.testcases.BeneficiaryManagementTest@6913c1fb]" started-at="2026-04-09T17:51:21 IST" name="testEmptyBeneficiaryName" description="Verify beneficiary with empty name" finished-at="2026-04-09T17:51:24 IST" duration-ms="2799" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyBeneficiaryName -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.BeneficiaryManagementTest@6913c1fb]" started-at="2026-04-09T17:51:24 IST" name="setup" finished-at="2026-04-09T17:51:53 IST" duration-ms="28525" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testEmptyAccountNumber()[pri:3, instance:com.banking.testcases.BeneficiaryManagementTest@6913c1fb]" started-at="2026-04-09T17:51:53 IST" name="testEmptyAccountNumber" description="Verify beneficiary with empty account number" finished-at="2026-04-09T17:52:16 IST" duration-ms="23495" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Should show validation error for empty account expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Should show validation error for empty account expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.banking.testcases.BeneficiaryManagementTest.testEmptyAccountNumber(BeneficiaryManagementTest.java:79)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyAccountNumber -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.BeneficiaryManagementTest@6913c1fb]" started-at="2026-04-09T17:52:16 IST" name="setup" finished-at="2026-04-09T17:52:44 IST" duration-ms="27175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testSpecialCharactersInName()[pri:4, instance:com.banking.testcases.BeneficiaryManagementTest@6913c1fb]" started-at="2026-04-09T17:52:44 IST" name="testSpecialCharactersInName" description="Verify beneficiary with special characters" finished-at="2026-04-09T17:52:47 IST" duration-ms="3286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSpecialCharactersInName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.banking.testcases.BeneficiaryManagementTest@6913c1fb]" started-at="2026-04-09T17:52:47 IST" name="tearDown" finished-at="2026-04-09T17:52:48 IST" duration-ms="1067" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.banking.testcases.BeneficiaryManagementTest -->
+      <class name="com.banking.testcases.SecurityValidationTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,org.testng.ITestContext)[pri:0, instance:com.banking.testcases.SecurityValidationTest@bccb269]" started-at="2026-04-09T17:59:20 IST" name="setUp" finished-at="2026-04-09T17:59:25 IST" duration-ms="5541" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@691533f]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.banking.testcases.SecurityValidationTest@bccb269]" started-at="2026-04-09T17:59:25 IST" name="resetToLoginPage" finished-at="2026-04-09T17:59:26 IST" duration-ms="766" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToLoginPage -->
+        <test-method signature="testSQLInjectionPrevention()[pri:1, instance:com.banking.testcases.SecurityValidationTest@bccb269]" started-at="2026-04-09T17:59:26 IST" name="testSQLInjectionPrevention" description="Verify SQL Injection prevention in login" finished-at="2026-04-09T18:01:05 IST" duration-ms="98584" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[SQL Injection should not bypass login expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: SQL Injection should not bypass login expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.banking.testcases.SecurityValidationTest.testSQLInjectionPrevention(SecurityValidationTest.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSQLInjectionPrevention -->
+        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.banking.testcases.SecurityValidationTest@bccb269]" started-at="2026-04-09T18:01:05 IST" name="resetToLoginPage" finished-at="2026-04-09T18:01:06 IST" duration-ms="785" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToLoginPage -->
+        <test-method signature="testXSSPrevention()[pri:2, instance:com.banking.testcases.SecurityValidationTest@bccb269]" started-at="2026-04-09T18:01:06 IST" name="testXSSPrevention" description="Verify XSS prevention in amount field" finished-at="2026-04-09T18:01:55 IST" duration-ms="49091" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[XSS script should be rejected expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: XSS script should be rejected expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.banking.testcases.SecurityValidationTest.testXSSPrevention(SecurityValidationTest.java:52)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testXSSPrevention -->
+        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.banking.testcases.SecurityValidationTest@bccb269]" started-at="2026-04-09T18:01:55 IST" name="resetToLoginPage" finished-at="2026-04-09T18:01:55 IST" duration-ms="580" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToLoginPage -->
+        <test-method signature="testAmountFieldValidation()[pri:3, instance:com.banking.testcases.SecurityValidationTest@bccb269]" started-at="2026-04-09T18:01:55 IST" name="testAmountFieldValidation" description="Verify amount field validation for special characters" finished-at="2026-04-09T18:03:10 IST" duration-ms="74723" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Should fail for invalid input: abc expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Should fail for invalid input: abc expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.banking.testcases.SecurityValidationTest.testAmountFieldValidation(SecurityValidationTest.java:83)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAmountFieldValidation -->
+        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.banking.testcases.SecurityValidationTest@bccb269]" started-at="2026-04-09T18:03:10 IST" name="resetToLoginPage" finished-at="2026-04-09T18:03:11 IST" duration-ms="473" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToLoginPage -->
+        <test-method signature="testErrorMessageDisplay()[pri:4, instance:com.banking.testcases.SecurityValidationTest@bccb269]" started-at="2026-04-09T18:03:11 IST" name="testErrorMessageDisplay" description="Verify error messages are displayed correctly" finished-at="2026-04-09T18:03:16 IST" duration-ms="5581" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testErrorMessageDisplay -->
+        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.banking.testcases.SecurityValidationTest@bccb269]" started-at="2026-04-09T18:03:16 IST" name="resetToLoginPage" finished-at="2026-04-09T18:03:17 IST" duration-ms="619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToLoginPage -->
+        <test-method signature="testNoSensitiveDataInURL()[pri:5, instance:com.banking.testcases.SecurityValidationTest@bccb269]" started-at="2026-04-09T18:03:17 IST" name="testNoSensitiveDataInURL" description="Verify no sensitive data in URL" finished-at="2026-04-09T18:03:43 IST" duration-ms="25733" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNoSensitiveDataInURL -->
+        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.banking.testcases.SecurityValidationTest@bccb269]" started-at="2026-04-09T18:03:43 IST" name="resetToLoginPage" finished-at="2026-04-09T18:03:43 IST" duration-ms="521" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToLoginPage -->
+        <test-method signature="testMultipleInvalidAttempts()[pri:6, instance:com.banking.testcases.SecurityValidationTest@bccb269]" started-at="2026-04-09T18:03:43 IST" name="testMultipleInvalidAttempts" description="Verify multiple invalid login attempts" finished-at="2026-04-09T18:04:41 IST" duration-ms="57944" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Login page should be displayed after attempt 1 expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Login page should be displayed after attempt 1 expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.banking.testcases.SecurityValidationTest.testMultipleInvalidAttempts(SecurityValidationTest.java:127)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMultipleInvalidAttempts -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.banking.testcases.SecurityValidationTest@bccb269]" started-at="2026-04-09T18:04:41 IST" name="tearDown" finished-at="2026-04-09T18:04:42 IST" duration-ms="677" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.banking.testcases.SecurityValidationTest -->
+      <class name="com.banking.testcases.FundTransferTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,org.testng.ITestContext)[pri:0, instance:com.banking.testcases.FundTransferTest@305b7c14]" started-at="2026-04-09T17:45:35 IST" name="setUp" finished-at="2026-04-09T17:45:40 IST" duration-ms="4826" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@691533f]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.FundTransferTest@305b7c14]" started-at="2026-04-09T17:45:40 IST" name="setup" finished-at="2026-04-09T17:46:06 IST" duration-ms="26850" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testSuccessfulFundTransfer()[pri:1, instance:com.banking.testcases.FundTransferTest@305b7c14]" started-at="2026-04-09T17:46:06 IST" name="testSuccessfulFundTransfer" description="Verify successful fund transfer with valid amount" finished-at="2026-04-09T17:46:08 IST" duration-ms="1598" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSuccessfulFundTransfer -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.FundTransferTest@305b7c14]" started-at="2026-04-09T17:46:08 IST" name="setup" finished-at="2026-04-09T17:46:37 IST" duration-ms="28480" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testZeroAmountTransfer()[pri:2, instance:com.banking.testcases.FundTransferTest@305b7c14]" started-at="2026-04-09T17:46:37 IST" name="testZeroAmountTransfer" description="Verify fund transfer fails with zero amount" finished-at="2026-04-09T17:46:58 IST" duration-ms="21002" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Transfer should fail with zero amount expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Transfer should fail with zero amount expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.banking.testcases.FundTransferTest.testZeroAmountTransfer(FundTransferTest.java:57)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testZeroAmountTransfer -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.FundTransferTest@305b7c14]" started-at="2026-04-09T17:46:58 IST" name="setup" finished-at="2026-04-09T17:47:25 IST" duration-ms="26762" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testNegativeAmountTransfer()[pri:3, instance:com.banking.testcases.FundTransferTest@305b7c14]" started-at="2026-04-09T17:47:25 IST" name="testNegativeAmountTransfer" description="Verify fund transfer fails with negative amount" finished-at="2026-04-09T17:47:45 IST" duration-ms="20893" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Transfer should fail with negative amount expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Transfer should fail with negative amount expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.banking.testcases.FundTransferTest.testNegativeAmountTransfer(FundTransferTest.java:67)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNegativeAmountTransfer -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.FundTransferTest@305b7c14]" started-at="2026-04-09T17:47:46 IST" name="setup" finished-at="2026-04-09T17:48:13 IST" duration-ms="27461" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testInvalidAmountTransfer()[pri:4, instance:com.banking.testcases.FundTransferTest@305b7c14]" started-at="2026-04-09T17:48:13 IST" name="testInvalidAmountTransfer" description="Verify fund transfer fails with invalid amount" finished-at="2026-04-09T17:48:34 IST" duration-ms="20735" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Transfer should fail with invalid amount expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Transfer should fail with invalid amount expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.banking.testcases.FundTransferTest.testInvalidAmountTransfer(FundTransferTest.java:77)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidAmountTransfer -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.FundTransferTest@305b7c14]" started-at="2026-04-09T17:48:34 IST" name="setup" finished-at="2026-04-09T17:49:04 IST" duration-ms="29655" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testEmptyAmountTransfer()[pri:5, instance:com.banking.testcases.FundTransferTest@305b7c14]" started-at="2026-04-09T17:49:04 IST" name="testEmptyAmountTransfer" description="Verify fund transfer fails with empty amount" finished-at="2026-04-09T17:49:24 IST" duration-ms="20699" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Transfer should fail with empty amount expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Transfer should fail with empty amount expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at com.banking.testcases.FundTransferTest.testEmptyAmountTransfer(FundTransferTest.java:87)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyAmountTransfer -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.FundTransferTest@305b7c14]" started-at="2026-04-09T17:49:25 IST" name="setup" finished-at="2026-04-09T17:49:51 IST" duration-ms="26665" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testDecimalAmountTransfer()[pri:6, instance:com.banking.testcases.FundTransferTest@305b7c14]" started-at="2026-04-09T17:49:51 IST" name="testDecimalAmountTransfer" description="Verify decimal amount transfer" finished-at="2026-04-09T17:49:52 IST" duration-ms="607" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDecimalAmountTransfer -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.banking.testcases.FundTransferTest@305b7c14]" started-at="2026-04-09T17:49:52 IST" name="tearDown" finished-at="2026-04-09T17:49:53 IST" duration-ms="823" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.banking.testcases.FundTransferTest -->
+      <class name="com.banking.testcases.LoginTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,org.testng.ITestContext)[pri:0, instance:com.banking.testcases.LoginTest@43c1b556]" started-at="2026-04-09T17:41:20 IST" name="setUp" finished-at="2026-04-09T17:41:31 IST" duration-ms="11396" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@691533f]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.banking.testcases.LoginTest@43c1b556]" started-at="2026-04-09T17:41:31 IST" name="resetToLoginPage" finished-at="2026-04-09T17:41:32 IST" duration-ms="601" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToLoginPage -->
+        <test-method signature="testInvalidLogin()[pri:1, instance:com.banking.testcases.LoginTest@43c1b556]" started-at="2026-04-09T17:41:32 IST" name="testInvalidLogin" description="Verify login fails with invalid credentials" finished-at="2026-04-09T17:42:03 IST" duration-ms="31358" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Login should fail for invalid credentials expected [null] but found [com.banking.pages.AccountSummaryPage@3592c1c4]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Login should fail for invalid credentials expected [null] but found [com.banking.pages.AccountSummaryPage@3592c1c4]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotSame(Assert.java:1586)
+at org.testng.Assert.assertNull(Assert.java:1519)
+at com.banking.testcases.LoginTest.testInvalidLogin(LoginTest.java:29)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLogin -->
+        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.banking.testcases.LoginTest@43c1b556]" started-at="2026-04-09T17:42:03 IST" name="resetToLoginPage" finished-at="2026-04-09T17:42:04 IST" duration-ms="469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToLoginPage -->
+        <test-method signature="testEmptyUsername()[pri:2, instance:com.banking.testcases.LoginTest@43c1b556]" started-at="2026-04-09T17:42:04 IST" name="testEmptyUsername" description="Verify login fails with empty username" finished-at="2026-04-09T17:42:10 IST" duration-ms="6285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyUsername -->
+        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.banking.testcases.LoginTest@43c1b556]" started-at="2026-04-09T17:42:10 IST" name="resetToLoginPage" finished-at="2026-04-09T17:42:11 IST" duration-ms="589" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToLoginPage -->
+        <test-method signature="testEmptyPassword()[pri:3, instance:com.banking.testcases.LoginTest@43c1b556]" started-at="2026-04-09T17:42:11 IST" name="testEmptyPassword" description="Verify login fails with empty password" finished-at="2026-04-09T17:42:16 IST" duration-ms="5510" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyPassword -->
+        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.banking.testcases.LoginTest@43c1b556]" started-at="2026-04-09T17:42:16 IST" name="resetToLoginPage" finished-at="2026-04-09T17:42:17 IST" duration-ms="598" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToLoginPage -->
+        <test-method signature="testBothFieldsEmpty()[pri:4, instance:com.banking.testcases.LoginTest@43c1b556]" started-at="2026-04-09T17:42:17 IST" name="testBothFieldsEmpty" description="Verify login fails with both fields empty" finished-at="2026-04-09T17:42:23 IST" duration-ms="5633" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBothFieldsEmpty -->
+        <test-method is-config="true" signature="resetToLoginPage()[pri:0, instance:com.banking.testcases.LoginTest@43c1b556]" started-at="2026-04-09T17:42:23 IST" name="resetToLoginPage" finished-at="2026-04-09T17:42:23 IST" duration-ms="807" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- resetToLoginPage -->
+        <test-method signature="testErrorMessageForInvalidLogin()[pri:5, instance:com.banking.testcases.LoginTest@43c1b556]" started-at="2026-04-09T17:42:23 IST" name="testErrorMessageForInvalidLogin" description="Verify error message for invalid login" finished-at="2026-04-09T17:42:56 IST" duration-ms="32762" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Invalid login unexpectedly succeeded]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Invalid login unexpectedly succeeded
+at org.testng.Assert.fail(Assert.java:111)
+at com.banking.testcases.LoginTest.testErrorMessageForInvalidLogin(LoginTest.java:83)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testErrorMessageForInvalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.banking.testcases.LoginTest@43c1b556]" started-at="2026-04-09T17:42:56 IST" name="tearDown" finished-at="2026-04-09T17:42:58 IST" duration-ms="1246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.banking.testcases.LoginTest -->
+      <class name="com.banking.testcases.AccountSummaryTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,org.testng.ITestContext)[pri:0, instance:com.banking.testcases.AccountSummaryTest@c0c2f8d]" started-at="2026-04-09T17:42:58 IST" name="setUp" finished-at="2026-04-09T17:43:04 IST" duration-ms="6707" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@691533f]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.AccountSummaryTest@c0c2f8d]" started-at="2026-04-09T17:43:04 IST" name="setup" finished-at="2026-04-09T17:43:40 IST" duration-ms="35939" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testAccountBalanceDisplayed()[pri:1, instance:com.banking.testcases.AccountSummaryTest@c0c2f8d]" started-at="2026-04-09T17:43:40 IST" name="testAccountBalanceDisplayed" description="Verify account balance is displayed" finished-at="2026-04-09T17:43:41 IST" duration-ms="265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAccountBalanceDisplayed -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.AccountSummaryTest@c0c2f8d]" started-at="2026-04-09T17:43:41 IST" name="setup" finished-at="2026-04-09T17:44:09 IST" duration-ms="28791" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testAccountNumberVisibility()[pri:2, instance:com.banking.testcases.AccountSummaryTest@c0c2f8d]" started-at="2026-04-09T17:44:09 IST" name="testAccountNumberVisibility" description="Verify account number is visible" finished-at="2026-04-09T17:44:09 IST" duration-ms="99" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAccountNumberVisibility -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.AccountSummaryTest@c0c2f8d]" started-at="2026-04-09T17:44:09 IST" name="setup" finished-at="2026-04-09T17:44:38 IST" duration-ms="28312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testDashboardLoadsCorrectly()[pri:3, instance:com.banking.testcases.AccountSummaryTest@c0c2f8d]" started-at="2026-04-09T17:44:38 IST" name="testDashboardLoadsCorrectly" description="Verify dashboard loads correctly after login" finished-at="2026-04-09T17:44:38 IST" duration-ms="217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDashboardLoadsCorrectly -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.AccountSummaryTest@c0c2f8d]" started-at="2026-04-09T17:44:38 IST" name="setup" finished-at="2026-04-09T17:45:04 IST" duration-ms="26284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testNavigateToFundTransfer()[pri:4, instance:com.banking.testcases.AccountSummaryTest@c0c2f8d]" started-at="2026-04-09T17:45:04 IST" name="testNavigateToFundTransfer" description="Verify navigation to Fund Transfer page" finished-at="2026-04-09T17:45:05 IST" duration-ms="936" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNavigateToFundTransfer -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.AccountSummaryTest@c0c2f8d]" started-at="2026-04-09T17:45:05 IST" name="setup" finished-at="2026-04-09T17:45:32 IST" duration-ms="26880" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testNavigateToTransactionHistory()[pri:5, instance:com.banking.testcases.AccountSummaryTest@c0c2f8d]" started-at="2026-04-09T17:45:32 IST" name="testNavigateToTransactionHistory" description="Verify navigation to Transaction History page" finished-at="2026-04-09T17:45:34 IST" duration-ms="1855" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNavigateToTransactionHistory -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.banking.testcases.AccountSummaryTest@c0c2f8d]" started-at="2026-04-09T17:45:34 IST" name="tearDown" finished-at="2026-04-09T17:45:35 IST" duration-ms="647" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.banking.testcases.AccountSummaryTest -->
+      <class name="com.banking.testcases.TransactionHistoryTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,org.testng.ITestContext)[pri:0, instance:com.banking.testcases.TransactionHistoryTest@66d18979]" started-at="2026-04-09T17:52:48 IST" name="setUp" finished-at="2026-04-09T17:52:53 IST" duration-ms="5236" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[org.testng.TestRunner@691533f]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.TransactionHistoryTest@66d18979]" started-at="2026-04-09T17:52:53 IST" name="setup" finished-at="2026-04-09T17:53:24 IST" duration-ms="30528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testTransactionHistoryDisplayed()[pri:1, instance:com.banking.testcases.TransactionHistoryTest@66d18979]" started-at="2026-04-09T17:53:24 IST" name="testTransactionHistoryDisplayed" description="Verify transaction history is displayed" finished-at="2026-04-09T17:53:34 IST" duration-ms="10044" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTransactionHistoryDisplayed -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.TransactionHistoryTest@66d18979]" started-at="2026-04-09T17:53:34 IST" name="setup" finished-at="2026-04-09T17:54:03 IST" duration-ms="28801" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testFilterByDebitTransactions()[pri:2, instance:com.banking.testcases.TransactionHistoryTest@66d18979]" started-at="2026-04-09T17:54:03 IST" name="testFilterByDebitTransactions" description="Verify filter by debit transactions" finished-at="2026-04-09T17:54:43 IST" duration-ms="40774" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFilterByDebitTransactions -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.TransactionHistoryTest@66d18979]" started-at="2026-04-09T17:54:43 IST" name="setup" finished-at="2026-04-09T17:55:11 IST" duration-ms="27697" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testFilterByCreditTransactions()[pri:3, instance:com.banking.testcases.TransactionHistoryTest@66d18979]" started-at="2026-04-09T17:55:11 IST" name="testFilterByCreditTransactions" description="Verify filter by credit transactions" finished-at="2026-04-09T17:55:52 IST" duration-ms="40814" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFilterByCreditTransactions -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.TransactionHistoryTest@66d18979]" started-at="2026-04-09T17:55:52 IST" name="setup" finished-at="2026-04-09T17:56:22 IST" duration-ms="29814" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testResetFilter()[pri:4, instance:com.banking.testcases.TransactionHistoryTest@66d18979]" started-at="2026-04-09T17:56:22 IST" name="testResetFilter" description="Verify reset filter works" finished-at="2026-04-09T17:57:53 IST" duration-ms="91522" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testResetFilter -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.banking.testcases.TransactionHistoryTest@66d18979]" started-at="2026-04-09T17:57:53 IST" name="setup" finished-at="2026-04-09T17:58:28 IST" duration-ms="34801" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testInvalidFilter()[pri:5, instance:com.banking.testcases.TransactionHistoryTest@66d18979]" started-at="2026-04-09T17:58:28 IST" name="testInvalidFilter" description="Verify error message for invalid filter" finished-at="2026-04-09T17:59:19 IST" duration-ms="51084" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidFilter -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.banking.testcases.TransactionHistoryTest@66d18979]" started-at="2026-04-09T17:59:19 IST" name="tearDown" finished-at="2026-04-09T17:59:20 IST" duration-ms="688" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.banking.testcases.TransactionHistoryTest -->
+    </test> <!-- Chrome Tests -->
+  </suite> <!-- Banking Application Test Suite -->
+</testng-results>
